@@ -5,4 +5,4 @@ def test_login(user, password):
         print("Login failed")
 
 test_login("admin", "1234")
-test_login("useddr", "0000")
+test_login("useddr", "1111")
